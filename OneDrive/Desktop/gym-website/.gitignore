@@ -1,0 +1,45 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+backend/venv/
+
+# Backend database and local artifacts
+backend/*.db
+backend/*.sqlite3
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Node / Next.js
+node_modules/
+frontend/gym-app/.next/
+frontend/gym-app/out/
+frontend/gym-app/coverage/
+frontend/gym-app/*.tsbuildinfo
+
+# Package manager debug files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
